@@ -8,3 +8,4 @@ class SiteContato extends Model
 {
     //
 }
+
